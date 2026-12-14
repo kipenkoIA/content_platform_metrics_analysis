@@ -96,4 +96,4 @@ Procrastinate Pro+ — приложение с развлекательным к
 
 - Тетрадка с выполнением проекта `project_5.ipynb`
     - **!** GitHub блокирует переход по ссылкам внутри тетрадки — содержание не работает
-- Для использования переходов содержания нужно использовать [отображение страницы в nbviewer](https://nbviewer.org/).
+- Для использования переходов содержания нужно использовать [отображение страницы в nbviewer](https://nbviewer.org/github/kipenkoIA/content_platform_metrics_analysis/blob/main/project.ipynb).
